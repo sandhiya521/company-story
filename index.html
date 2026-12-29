@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clear, year-by-year story of Tarangini Packaging Private Limited based on its fictional company filings.">
+  <title>CompanyStory — Tarangini Packaging</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="CompanyStory home"><span class="brand-mark">C</span><span>company<span class="brand-light">story</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <a class="nav-item active" href="#overview"><span class="nav-icon">▦</span> Overview</a>
+      <a class="nav-item" href="#financials"><span class="nav-icon">↗</span> Financial story</a>
+      <a class="nav-item" href="#timeline"><span class="nav-icon">◷</span> Company timeline</a>
+      <a class="nav-item" href="#filings"><span class="nav-icon">▤</span> Filing records</a>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong>Make sense of filings</strong><p>Turn complex records into a clear company story.</p></div>
+        <div class="profile"><div class="avatar">CS</div><div><strong>CompanyStory</strong><small>Research workspace</small></div><span class="profile-dots">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">Companies <span>/</span> <strong>Company overview</strong></div>
+        <div class="top-actions"><span class="demo-pill"><i></i> Sample company data</span><button class="icon-button" id="printBtn" title="Print or save as PDF" aria-label="Print">↗</button></div>
+      </header>
+
+      <section class="page-content" id="overview">
+        <div class="eyebrow">COMPANY PROFILE <span>·</span> PRIVATE LIMITED</div>
+        <div class="company-heading">
+          <div class="company-symbol">TP</div>
+          <div class="company-title"><h1>Tarangini Packaging Private Limited</h1><p>Company journey, financial performance and filing activity</p></div>
+          <span class="status-chip"><span></span> Profile generated</span>
+        </div>
+
+        <div class="notice"><span class="notice-icon">ⓘ</span><div><strong>About this data</strong><p>This is a fictional company and all figures are illustrative. This page summarises the supplied filings; it is not an audit, credit rating or legal opinion.</p></div></div>
+
+        <div class="section-head"><div><div class="eyebrow">AT A GLANCE</div><h2>The big picture</h2></div><span class="muted small">Based on available filings · FY 2016–17 to FY 2024–25</span></div>
+        <div class="metrics-grid">
+          <article class="metric-card"><div class="metric-top"><span>Latest reported revenue</span><span class="metric-icon purple">₹</span></div><div class="metric-value" id="latestRevenue">—</div><div class="metric-foot" id="revenueFoot">FY 2024–25</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Latest reported profit</span><span class="metric-icon green">↗</span></div><div class="metric-value" id="latestProfit">—</div><div class="metric-foot" id="profitFoot">FY 2024–25</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Years with accounts</span><span class="metric-icon blue">▤</span></div><div class="metric-value" id="yearsCount">—</div><div class="metric-foot">One financial year is missing</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Records reviewed</span><span class="metric-icon amber">✓</span></div><div class="metric-value" id="recordsCount">—</div><div class="metric-foot" id="issueFoot">Quality checks in progress</div></article>
+        </div>
+
+        <section class="panel financial-panel" id="financials">
+          <div class="section-head panel-head"><div><div class="eyebrow">FINANCIAL PERFORMANCE</div><h2>Revenue &amp; profit over time</h2><p class="subtext">Reported values normalised to ₹ lakh for comparison.</p></div><div class="legend"><span><i class="legend-revenue"></i> Revenue</span><span><i class="legend-profit"></i> Profit</span></div></div>
+          <div class="chart-wrap"><div class="chart-y-label"><span>₹1,200L</span><span>₹900L</span><span>₹600L</span><span>₹300L</span><span>₹0</span></div><div class="chart-area"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="bars" id="financialChart" aria-label="Revenue and profit bar chart"></div></div></div>
+          <div class="chart-caption"><span>Financial year</span><span>Figures based on the latest available accounts filing for each year.</span></div>
+          <div class="insight-strip"><span class="insight-spark">✦</span><p id="financialInsight">Loading financial insight…</p></div>
+        </section>
+
+        <div class="content-grid">
+          <section class="panel timeline-panel" id="timeline">
+            <div class="section-head panel-head"><div><div class="eyebrow">MILESTONES</div><h2>Company timeline</h2><p class="subtext">Key events from the records, in date order.</p></div></div>
+            <div class="timeline" id="timelineList"></div>
+          </section>
+          <section class="panel quality-panel" id="quality">
+            <div class="section-head panel-head"><div><div class="eyebrow">DATA QUALITY</div><h2>Things worth a closer look</h2><p class="subtext">Potential issues found in the supplied records.</p></div><span class="issue-count" id="issueCount">—</span></div>
+            <div id="issueList" class="issue-list"></div>
+            <div class="quality-note"><span>ⓘ</span><p>These are review flags, not proof of wrongdoing. Check the original MCA documents before making a decision.</p></div>
+          </section>
+        </div>
+
+        <section class="panel filings-panel" id="filings">
+          <div class="section-head panel-head filings-heading"><div><div class="eyebrow">SOURCE RECORDS</div><h2>Filing register</h2><p class="subtext">Explore the individual records behind this company story.</p></div><span class="record-total" id="recordTotal">— records</span></div>
+          <div class="table-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search form, ID or detail…" aria-label="Search filing records"></label><select id="formFilter" aria-label="Filter by filing type"><option value="all">All filing types</option></select><span class="table-count" id="tableCount"></span></div>
+          <div class="table-scroll"><table><thead><tr><th>FILING ID</th><th>FORM</th><th>DATE FILED</th><th>FINANCIAL YEAR</th><th>DETAIL</th><th>STATUS</th></tr></thead><tbody id="filingsBody"></tbody></table></div>
+          <div class="table-footer"><span id="tableFooterText"></span><button id="showAllBtn" class="text-button">Show all records ↓</button></div>
+        </section>
+        <footer class="footer"><span>CompanyStory <span class="footer-dot">·</span> A clearer view of company filings</span><span>Illustrative data only <span class="footer-dot">·</span> Not an official MCA record</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
